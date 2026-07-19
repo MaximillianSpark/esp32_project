@@ -1,8 +1,0 @@
-{
-    "go.toolsEnvVars": {
-        "GOOS": "linux",
-        "GOARCH": "arm",
-        "GOROOT": "C:\\Users\\Maximillan Spark\\AppData\\Local\\tinygo\\goroot-ab3fefb363ab2cd137ff1f2aa0e816c32f281e78a080856f3c2118b2b589af35",
-        "GOFLAGS": "-tags=xtensa,baremetal,linux,arm,esp32,esp,esp32_coreboard_v2,tinygo,purego,osusergo,math_big_pure_go,gc.conservative,scheduler.tasks,serial.uart,tinygo.unicore"
-    }
-}
